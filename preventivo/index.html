@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preventivo matrimoni — sway.</title>
+<meta name="description" content="Montatevi il preventivo del matrimonio: servizio base, festa, seconda inquadratura, foto di Mino Pasqualone e album. Il prezzo si aggiorna da solo.">
+<link rel="canonical" href="https://swaymov.it/preventivo/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#ece2c9">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="sway.">
+<meta property="og:title" content="Il preventivo lo montate voi"><meta property="og:description" content="Montatevi il preventivo del matrimonio: servizio base, festa, seconda inquadratura, foto di Mino Pasqualone e album. Il prezzo si aggiorna da solo.">
+<meta property="og:url" content="https://swaymov.it/preventivo/"><meta property="og:image" content="https://swaymov.it/preventivo/img/poster.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../favicon.png">
+<style>
+@font-face{font-family:'Gothic Alto';font-display:swap;src:url(../font/gothic-condensed.woff2) format('woff2')}
+@font-face{font-family:'Special Gothic';font-weight:400 700;font-display:swap;src:url(../font/special-gothic-latin.woff2) format('woff2')}
+:root{--terra:#36241a;--sabbia:#ece2c9;--bosco:#4c6547;--fuoco:#f0852d;--cuoio:#7b431c;--salvia:#c6caa3;--ink:#1b2219;--crema:#f6f0e1;--alto:'Gothic Alto','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color-scheme:light;background:var(--sabbia);color:var(--ink);font:17px/1.5 'Special Gothic',Arial,Helvetica,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--alto);font-weight:400;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,6vw,60px)}
+p{margin:0}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--fuoco);outline-offset:3px}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(48px,7vw,88px)}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:12px 22px;background:var(--fuoco);color:#1b1408;font-weight:650;font-size:19px;text-decoration:none;border:0;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header .in{display:flex;align-items:center;justify-content:space-between;padding-block:9px}
+header a{display:block;padding-block:7px}
+header img{height:30px;width:auto}
+header span{font-family:var(--alto);font-size:20px}
+</style>
+<header><div class="in"><a href="../" aria-label="sway., torna al sito"><img src="../img/logo-sway.webp" alt="sway." width="600" height="201"></a><span>Preventivo matrimoni</span></div></header>
+
+<style>
+.hero{background:var(--terra);color:var(--crema);padding-block:clamp(28px,4vw,56px) clamp(36px,5vw,64px)}
+.top{display:grid;gap:22px}
+h1{font-size:clamp(46px,7.4vw,84px)}
+.top p{margin-top:12px;max-width:34em;color:#e4d8c4}
+.mon{position:relative;background:#1a110c;aspect-ratio:2/1;overflow:hidden}
+.mon video{width:100%;height:100%;object-fit:cover}
+.mon i{position:absolute;width:18px;height:18px;border:solid var(--crema);opacity:.9}
+.mon i:nth-of-type(1){left:14px;top:14px;border-width:2px 0 0 2px}.mon i:nth-of-type(2){right:14px;top:14px;border-width:2px 2px 0 0}
+.mon i:nth-of-type(3){left:14px;bottom:14px;border-width:0 0 2px 2px}.mon i:nth-of-type(4){right:14px;bottom:14px;border-width:0 2px 2px 0}
+.mon button{position:absolute;inset:auto auto 22px 22px;min-width:44px;min-height:44px;padding:0 14px;border:0;background:rgba(26,17,12,.82);color:var(--crema);font-size:15px;cursor:pointer}
+@media(min-width:820px){.top{grid-template-columns:5fr 7fr;align-items:center;gap:48px}}
+.tl{position:relative;margin-top:26px}
+.clips,.lane{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.clip{padding:0;border:0;background:none;text-align:left;cursor:pointer;display:block}
+.clip[disabled]{cursor:default;opacity:1;color:inherit}
+.clip span{display:block;position:relative;height:clamp(84px,13vw,150px);background:#1a110c;overflow:hidden}
+.clip img{width:100%;height:100%;object-fit:cover;opacity:.34;filter:grayscale(1);transition:opacity .25s,filter .25s}
+.clip span::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font:400 42px/1 var(--alto);color:var(--crema)}
+.clip.on img{opacity:1;filter:none}
+.clip.on span::after{content:"";inset:0;border:solid var(--fuoco);border-width:3px 6px}
+.clip.fix span::after{border-color:var(--salvia)}
+.clip b{display:block;font:400 clamp(17px,2.4vw,26px)/1.1 var(--alto);margin-top:8px}
+.clip small{display:block;font-size:13px;line-height:1.3;color:#dccdb5}
+.lanes{display:grid;gap:6px;margin-top:14px}
+.lane button{height:40px;padding:0 8px;border:1.5px dashed rgba(246,240,225,.45);background:none;color:#e4d8c4;font:400 18px/1 var(--alto);text-align:left;white-space:nowrap;overflow:hidden;cursor:pointer;transition:background .2s}
+.lane button[disabled]{cursor:default}
+.lane button.on{border:0;background:var(--salvia);color:var(--ink)}
+.lane button.foto.on{background:var(--sabbia)}
+.ph{position:absolute;top:-8px;height:calc(clamp(84px,13vw,150px) + 8px);left:0;width:2px;background:var(--fuoco);pointer-events:none}
+.ph::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top:9px solid var(--fuoco);border-bottom:0}
+.sotto{display:grid;gap:14px;margin-top:20px;font-size:16px;color:#e4d8c4}
+.sotto a{display:inline-flex;align-items:center;min-height:44px;color:var(--crema);font-weight:600;text-underline-offset:5px;text-decoration-color:var(--fuoco);text-decoration-thickness:2px}
+@media(min-width:820px){.sotto{grid-template-columns:1fr auto;align-items:center}}
+</style>
+<main>
+<section class="hero"><div class="in">
+  <div class="top">
+    <div><h1>Il preventivo lo montate voi</h1>
+    <p>Partite dal servizio base e aggiungete quello che vi serve. Il prezzo si aggiorna da solo, senza scomodare lo zio ragioniere.</p></div>
+    <div class="mon"><video id="v" poster="img/poster.jpg" muted playsinline aria-label="Scene dai film di matrimonio di sway., senza audio"></video><i></i><i></i><i></i><i></i><button id="pp" type="button">Pausa</button></div>
+  </div>
+  <div class="tl" id="tl">
+    <div class="clips" id="clips"></div>
+    <div class="lanes" id="lanes"></div>
+    <div class="ph" id="ph"></div>
+  </div>
+  <div class="sotto"><p>Di base resto dai preparativi al taglio della torta, poi sparisco. Toccate Festa se mi volete anche per i balli.</p>
+  <a href="https://www.youtube.com/watch?v=JIYY6nhRPEQ" target="_blank" rel="noopener">Guardate un film intero: Antonio e Martina</a></div>
+</div></section>
+
+<style>
+.opz{display:grid;margin-top:28px;border-top:1.5px solid var(--ink)}
+.opz label{display:grid;grid-template-columns:28px 1fr auto;gap:4px 14px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(27,34,25,.28);cursor:pointer}
+.opz h3{font-size:clamp(28px,4vw,38px)}
+.opz .pz{font-family:var(--alto);font-size:clamp(24px,3.4vw,32px);white-space:nowrap}
+.opz p{grid-column:2/-1;color:#474b3d}
+.opz input{appearance:none;-webkit-appearance:none;width:28px;height:28px;margin:0;border:2px solid var(--ink);border-radius:50%;cursor:pointer}
+.opz input:checked{background:radial-gradient(circle,var(--ink) 0 7px,transparent 8px)}
+.fo input[type=checkbox]{border-radius:0}
+.fo .opz input[type=checkbox]:checked{background:linear-gradient(var(--ink),var(--ink)) center/14px 14px no-repeat}
+.opz .spento{opacity:.55;cursor:default}
+.capo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px}
+.capo b{font:400 clamp(38px,6vw,60px)/1.02 var(--alto);white-space:nowrap}
+.capo small{font:600 17px/1 'Special Gothic',Arial,sans-serif;margin-right:10px}
+.base{display:grid;gap:24px;margin-top:28px;padding-top:24px;border-top:1.5px solid var(--ink)}
+.base h3{font-size:clamp(28px,4vw,38px)}
+.base p{color:#474b3d}
+.bar{height:26px;margin-top:10px;background:rgba(27,34,25,.09)}
+.bar span{display:block;height:100%;background:var(--bosco);transition:width .35s}
+.anche{display:grid;gap:24px}
+@media(min-width:820px){.anche{grid-template-columns:1fr 1fr;column-gap:56px}}
+.nota{margin-top:20px}
+</style>
+<section class="band"><div class="in">
+  <div class="capo"><h2>Il servizio base</h2><b><small>si parte da</small><span id="pbase"></span></b></div>
+  <div class="base">
+    <div><h3>Il film</h3><p id="durata"></p><div class="bar"><span id="bfilm"></span></div></div>
+    <div><h3>Il video breve</h3><p>Fino a 2 minuti e mezzo: quello da mandare a tutti.</p><div class="bar"><span style="width:11%"></span></div></div>
+    <div class="anche">
+      <div><h3>Il drone</h3><p>Il posto visto dall’alto, dove si può volare.</p></div>
+      <div><h3>La giornata</h3><p>Arrivo per i preparativi e resto fino al taglio della torta.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ver{background:var(--bosco);color:var(--crema)}
+.ver .opz{border-color:var(--crema)}
+.ver .opz label{grid-template-columns:1fr auto 58px;border-color:rgba(246,240,225,.35)}
+.ver .opz p{grid-column:1/-1;color:#e9e5d2;max-width:46em}
+.ver input{width:58px;height:34px;border-radius:17px;border-color:var(--crema);background:radial-gradient(circle at 15px 50%,var(--crema) 0 10px,transparent 11px)}
+.ver input:checked{background:radial-gradient(circle at 39px 50%,#1b1408 0 10px,transparent 11px),var(--fuoco);border-color:var(--fuoco)}
+@media(min-width:820px){.ver .opz{grid-template-columns:1fr 1fr;column-gap:56px}.ver label:last-child{grid-column:1/-1}}
+</style>
+<section class="ver band"><div class="in">
+  <h2>Aggiungete qualcosa?</h2>
+  <div class="opz" id="extra"></div>
+</div></section>
+
+<style>.fo{background:var(--salvia)}.fo .opz p{color:#3a3f30}</style>
+<section class="fo band"><div class="in">
+  <h2>E le foto?</h2>
+  <p class="nota">Scatta Mino Pasqualone. Insieme siamo Hearts in Frames: lui ferma le cose, io le faccio muovere.</p>
+  <div class="opz" id="foto"></div>
+</div></section>
+
+<style>
+.noi{display:grid;gap:20px;margin-top:28px}
+.noi label{display:block;font-weight:600}
+.noi input{display:block;width:100%;height:56px;margin-top:6px;padding:0 14px;border:2px solid var(--ink);border-radius:0;background:var(--crema);font-size:18px;-webkit-appearance:none;appearance:none}
+@media(min-width:820px){.noi{grid-template-columns:repeat(3,1fr)}}
+.chi .nota{min-height:3em}
+</style>
+<section class="band chi"><div class="in">
+  <h2>E voi chi siete?</h2>
+  <div class="noi">
+    <label for="nomi">I vostri nomi<input id="nomi" autocomplete="off" placeholder="Giulia e Marco"></label>
+    <label for="data">Il giorno<input id="data" type="date"></label>
+    <label for="luogo">Dove vi sposate<input id="luogo" autocomplete="off" placeholder="Termoli, o Bali: vengo uguale"></label>
+  </div>
+  <p class="nota" id="risp" aria-live="polite"></p>
+</div></section>
+
+<style>
+.conto{background:var(--terra);color:var(--crema)}
+.due{display:grid;gap:40px}
+@media(min-width:900px){.due{grid-template-columns:7fr 5fr;gap:72px}}
+.righe{list-style:none;margin:26px 0 0;padding:0;border-top:1.5px solid var(--crema)}
+.righe li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(246,240,225,.25)}
+.righe span:last-child{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:18px 0 24px;font:400 clamp(44px,8vw,72px)/1 var(--alto)}
+.tot b{font-weight:400;color:var(--fuoco);white-space:nowrap}
+.copia{width:100%;min-height:52px;margin-top:10px;background:none;border:2px solid var(--crema);cursor:pointer;font-weight:600}
+#testo{width:100%;height:220px;margin-top:10px;padding:12px;background:var(--crema);color:var(--ink);border:0;font-size:16px}
+.serie h3{font-size:34px}
+.serie ul{margin:16px 0 0;padding:0;list-style:none}
+.serie li{padding:11px 0;border-bottom:1px solid rgba(246,240,225,.25);color:#e4d8c4}
+</style>
+<section class="conto band" id="conto"><div class="in due">
+  <div>
+    <h2>Il conto, prima dell’amaro</h2>
+    <ul class="righe" id="righe"></ul>
+    <p class="tot"><span>Totale</span><b id="tot"></b></p>
+    <a class="cta" id="wa" target="_blank" rel="noopener" href="https://wa.me/393451824495">Mandatemelo su WhatsApp</a>
+    <button class="copia" id="copia" type="button">Copia il riepilogo</button>
+    <textarea id="testo" readonly hidden aria-label="Riepilogo da copiare"></textarea>
+  </div>
+  <div class="serie"><h3>Le cose serie</h3><ul>
+    <li>È una stima: diventa un preventivo vero quando vi rispondo io. Lo stesso vale per la data.</li>
+    <li>L’album parte da 280&nbsp;€: il prezzo finale dipende da quale scegliete.</li>
+    <li>La trasferta è a parte. La calcolo appena so dove vi sposate.</li>
+    <li>Due revisioni sono comprese. Dalla terza in poi, 50&nbsp;€ l’una.</li>
+    <li>Le modifiche si chiedono entro un mese dalla prima consegna.</li>
+    <li>Tengo i girati originali per 90 giorni dalla consegna finale.</li>
+  </ul></div>
+</div></section>
+
+</main>
+
+<style>
+footer{background:var(--ink);color:var(--crema);padding-block:36px 56px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;font-size:16px}
+footer img{height:40px;width:auto}
+footer a{display:inline-block;padding-block:10px}
+.giu{position:fixed;inset:auto 0 0;z-index:9;background:var(--ink);color:var(--crema);transition:transform .25s;padding-bottom:env(safe-area-inset-bottom,0px)}
+.giu.via{transform:translateY(110%);visibility:hidden}
+.giu .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.giu b{font:400 34px/1 var(--alto);white-space:nowrap}
+.giu .cta{min-height:48px;font-size:17px;padding:8px 18px}
+</style>
+<footer><div class="in"><img src="img/logo-bianco.png" alt="sway." width="600" height="201"><p>Manuel Capparelli, Campobasso. Io giro, Mino Pasqualone scatta.</p><p><a href="../#matrimoni">Torna al sito</a><br>WhatsApp 345 182 4495</p></div></footer>
+<div class="giu" id="giu"><div class="in"><b id="tot2"></b><a class="cta" href="#conto">Guardate il conto</a></div></div>
+
+<script>
+{
+/* ---- LISTINO: prezzi in euro ---- */
+const BASE=1300;
+const MOM=[
+ {id:'prep',n:'Preparativi',fix:1,a:0,b:2.56},
+ {id:'cer',n:'Cerimonia',fix:1,a:2.56,b:6.52},
+ {id:'rit',n:'Ritratti',fix:1,a:6.52,b:11.36},
+ {id:'torta',n:'Torta',fix:1,a:11.36,b:14.08},
+ {id:'festa',n:'Festa',a:14.08,b:17.3}];
+const EXTRA=[
+ {id:'cam',n:'Seconda inquadratura',p:350,d:'Un secondo operatore: uno guarda chi dice sì, l’altro chi piange in seconda fila.'},
+ {id:'lungo',n:'Film più lungo',p:400,d:'Oltre i 15 minuti, per chi vuole rivedere tutto con calma. Parenti compresi.'},
+ {id:'festa',n:'Festa dopo la torta',p:200,d:'Balli, cravatte in testa e tutto quello che succede dopo il taglio.'}];
+const FOTO=[
+ {id:'no',n:'Solo video, grazie',p:0,d:'Alle foto avete già pensato.'},
+ {id:'uno',n:'Mino',p:1300,r:'Foto di Mino, in digitale',d:'Un fotografo, foto consegnate in digitale.'},
+ {id:'due',n:'Mino e un altro fotografo',p:1600,r:'Foto con due fotografi, in digitale',d:'Due fotografi, foto consegnate in digitale.'}];
+const ALBUM={id:'album',n:'Album stampato',p:280,d:'Da sfogliare sul divano, non da scorrere col pollice.'};
+const INPS=.04, KEY='sway-preventivo-nozze-1', $=i=>document.getElementById(i);
+const eur=n=>{const r=Math.round(n*100)/100;return r.toLocaleString('it-IT',{useGrouping:'always',minimumFractionDigits:r%1?2:0,maximumFractionDigits:2})+' €'};
+let S={on:{},foto:'no',nomi:'',data:'',luogo:''};
+
+$('clips').innerHTML=MOM.map(m=>`<button class="clip${m.fix?' on fix':''}" type="button" data-m="${m.id}" ${m.fix?'disabled':''}><span><img src="img/m${MOM.indexOf(m)}.jpg" alt=""></span><b>${m.n}</b><small>${m.fix?'compreso':'+ '+eur(EXTRA.find(e=>e.id===m.id).p)}</small></button>`).join('');
+$('lanes').innerHTML=`<div class="lane"><button type="button" class="on" disabled style="grid-column:2/4">Drone, compreso</button></div>
+<div class="lane"><button type="button" data-m="cam" style="grid-column:1/5">Seconda inquadratura</button></div>
+<div class="lane"><button type="button" class="foto" id="lfoto" style="grid-column:1/5">Foto di Mino</button></div>`;
+$('pbase').textContent=eur(BASE);
+$('extra').innerHTML=EXTRA.map(e=>`<label for="e-${e.id}"><h3>${e.n}</h3><span class="pz">+ ${eur(e.p)}</span><input type="checkbox" role="switch" id="e-${e.id}" data-x="${e.id}"><p>${e.d}</p></label>`).join('');
+$('foto').innerHTML=FOTO.map(f=>`<label for="f-${f.id}"><input type="radio" name="foto" id="f-${f.id}" value="${f.id}"><h3>${f.n}</h3><span class="pz">${f.p?'+ '+eur(f.p):''}</span><p>${f.d}</p></label>`).join('')+`<label for="e-album" id="lalbum"><input type="checkbox" id="e-album" data-x="album"><h3>${ALBUM.n}</h3><span class="pz">da ${eur(ALBUM.p)}</span><p id="dalbum"></p></label>`;
+
+const giorno=()=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(S.data);return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const lungo=d=>d.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+function conto(){
+  const r=[['Servizio base: film fino a 15 minuti, video breve, drone',BASE]], ex=EXTRA.filter(e=>S.on[e.id]), f=FOTO.find(x=>x.id===S.foto), album=f.p>0&&!!S.on.album;
+  let video=BASE;
+  for(const e of ex){r.push([e.n,e.p]);video+=e.p}
+  const inps=video*INPS; r.push(['Rivalsa INPS 4% sul video',inps]);
+  if(f.p)r.push([f.r,f.p]);
+  if(album)r.push([ALBUM.n,ALBUM.p,1]);
+  return{r,ex,f,album,t:video+inps+f.p+(album?ALBUM.p:0)};
+}
+function testo(){
+  const c=conto(), g=giorno();
+  return ['Ciao sway! Ci siamo montati il preventivo.','',S.nomi.trim()&&'Noi: '+S.nomi.trim(),g&&'Quando: '+lungo(g),S.luogo.trim()&&'Dove: '+S.luogo.trim(),
+   'Servizio base: film fino a 15 minuti, video breve, drone, dai preparativi al taglio della torta',c.ex.length&&'In più: '+c.ex.map(e=>e.n.toLowerCase()).join(', '),c.f.p?c.f.r:'Foto: no, grazie',c.album&&'Album stampato: sì',
+   `Totale: ${c.album?'da ':''}${eur(c.t)} (INPS 4% compresa, trasferta da calcolare)`,'','Che dici, ci sei?'].filter(l=>l||l==='').join('\n');
+}
+let mostrato=null,raf=0;
+const fermo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let daa='';
+function scrivi(n){$('tot').textContent=$('tot2').textContent=daa+eur(n)}
+function gira(a){
+  cancelAnimationFrame(raf);
+  if(mostrato===null||fermo||document.hidden){mostrato=a;return scrivi(a)}
+  const da=mostrato,t0=performance.now();mostrato=a;
+  const passo=t=>{const k=Math.min(1,(t-t0)/350);scrivi(k<1?Math.round(da+(a-da)*(1-(1-k)**3)):a);if(k<1)raf=requestAnimationFrame(passo)};
+  raf=requestAnimationFrame(passo);
+}
+function disegna(){
+  document.querySelectorAll('[data-m]').forEach(b=>{const m=MOM.find(o=>o.id===b.dataset.m);if(m&&m.fix)return;const on=!!S.on[b.dataset.m];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  document.querySelectorAll('[data-x]').forEach(i=>i.checked=!!S.on[i.dataset.x]);
+  FOTO.forEach(f=>$('f-'+f.id).checked=f.id===S.foto);
+  const conFoto=S.foto!=='no';
+  $('lfoto').classList.toggle('on',conFoto);$('lfoto').setAttribute('aria-pressed',conFoto);$('lfoto').textContent=S.foto==='due'?'Foto di Mino e un altro fotografo':'Foto di Mino';
+  $('e-album').disabled=!conFoto;$('e-album').checked=conFoto&&!!S.on.album;$('lalbum').classList.toggle('spento',!conFoto);$('dalbum').textContent=conFoto?ALBUM.d:'Prima servono le foto: scegliete chi scatta.';
+  $('durata').textContent=S.on.lungo?'Più lungo di 15 minuti, per rivedere tutto con calma.':'Fino a 15 minuti: la giornata intera, senza i tempi morti.';$('bfilm').style.width=S.on.lungo?'100%':'66%';
+  const c=conto();
+  $('righe').replaceChildren(...c.r.map(([n,p,da])=>{const l=document.createElement('li'),a=document.createElement('span'),b=document.createElement('span');a.textContent=n;b.textContent=(da?'da ':'')+eur(p);l.append(a,b);return l}));
+  daa=c.album?'da ':'';gira(c.t);
+  const g=giorno(),oggi=new Date();oggi.setHours(0,0,0,0);
+  $('risp').textContent=!g?'Me la segno a matita. Diventa penna quando vi confermo che sono libero.':g<oggi?'Questa data è già passata. Se vi siete sposati di nascosto, auguri!':lungo(g)[0].toUpperCase()+lungo(g).slice(1)+'. Me la segno a matita, diventa penna quando vi confermo che sono libero.';
+  $('wa').href='https://wa.me/393451824495?text='+encodeURIComponent(testo());
+  $('testo').hidden=true;
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+}
+/* ---- il video salta i momenti spenti ---- */
+const v=$('v'),att=m=>m.fix||S.on[m.id];
+const dove=t=>MOM.find(m=>t<m.b-.03)||null;
+function segue(){
+  const m=dove(v.currentTime);
+  if(!m||!att(m)){const i=m?MOM.indexOf(m):0,n=(m&&MOM.slice(i).find(att))||MOM.find(att);if(!v.seeking)v.currentTime=n.a+.02}
+  else{const i=MOM.indexOf(m);$('ph').style.left=(i+Math.min(1,Math.max(0,(v.currentTime-m.a)/(m.b-m.a))))*20+'%'}
+}
+v.addEventListener('ended',()=>{v.currentTime=MOM.find(att).a+.02;v.play().catch(()=>{})});
+const ciclo=()=>{if(!v.paused)segue();requestAnimationFrame(ciclo)};
+const tasto=()=>$('pp').textContent=v.paused?'Play':'Pausa';
+v.addEventListener('play',tasto);v.addEventListener('pause',tasto);v.addEventListener('seeked',segue);
+$('pp').addEventListener('click',()=>v.paused?v.play().catch(()=>{}):v.pause());
+
+function cambia(id){S.on[id]=!S.on[id];const m=MOM.find(o=>o.id===id);if(m){if(S.on[id])v.currentTime=m.a+.02;else segue()}disegna()}
+$('tl').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b&&!b.disabled)cambia(b.dataset.m)});
+$('extra').addEventListener('change',e=>cambia(e.target.dataset.x));
+$('foto').addEventListener('change',e=>{if(e.target.name==='foto'){S.foto=e.target.value;disegna()}else cambia('album')});
+$('lfoto').addEventListener('click',()=>{S.foto=S.foto==='no'?'uno':'no';disegna()});
+for(const k of['nomi','data','luogo'])$(k).addEventListener('input',e=>{S[k]=e.target.value;disegna()});
+async function copia(btn,area,t){const prima=btn.dataset.t||(btn.dataset.t=btn.textContent);try{await navigator.clipboard.writeText(t);btn.textContent='Copiato';setTimeout(()=>btn.textContent=prima,2000)}catch(e){area.hidden=false;area.value=t;area.focus();area.select()}}
+$('copia').addEventListener('click',e=>copia(e.currentTarget,$('testo'),testo()));
+const io=new IntersectionObserver(es=>es.forEach(e=>$('giu').classList.toggle('via',e.isIntersecting||e.boundingClientRect.top<0)),{threshold:.05});io.observe($('conto'));
+
+function via(){
+  let s;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  if(s){
+    for(const k of['nomi','data','luogo'])if(typeof s[k]==='string')S[k]=s[k];
+    for(const k of['cam','lungo','festa','album'])if(s.on&&s.on[k])S.on[k]=true;
+    if(FOTO.some(f=>f.id===s.foto))S.foto=s.foto;
+  }
+  for(const k of['nomi','data','luogo'])$(k).value=S[k]||'';
+  disegna();
+  tasto();
+  /* scaricato intero, così i salti tra un momento e l'altro sono immediati */
+  fetch('film.mp4').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{v.src=URL.createObjectURL(b)}).catch(()=>{v.src='film.mp4'}).then(()=>{
+    v.addEventListener('loadeddata',()=>{segue();if(!fermo)v.play().catch(tasto);ciclo()},{once:true});v.load()});
+}
+via();
+}
+</script>
+</body>
+</html>
